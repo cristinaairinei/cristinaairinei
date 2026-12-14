@@ -20,13 +20,6 @@ I enjoy exploring new technologies, building applications from scratch and under
 - **Tools & Testing:** Git, Docker, Postman, Swagger, JUnit, Mockito
 - **Concepts:** OOP, Design Patterns, MVC, REST APIs, Multithreading, Client-Server Architecture
 
-## Selected Projects
-
-- **ParkSpot** — Smart parking assistant for iOS
-- **Travel Booking** — Distributed client-server application
-- **Toy Language Interpreter** — Custom programming language interpreter in Java
-- **Smart Environment Monitoring** — Arduino-based temperature and humidity monitoring system
-- **Fitness Tracker** — C++ desktop application with layered architecture
 
 ## Currently Exploring
 
