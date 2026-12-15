@@ -1,115 +1,104 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:C9A7EB,100:9CA9D9&height=200&section=header&text=Hi,%20I'm%20Cristina!&fontSize=45&fontColor=ffffff&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:C9A7EB,100:9CA9D9&height=200&section=header&text=Maria%20Cristina%20Airinei&fontSize=35&fontColor=ffffff"/>
 
-## | About Me
+## A little about me
 
-🎓 Third-year Information Engineering student at Babeș-Bolyai University, Cluj-Napoca.
+I'm a third-year Information Engineering student at Babeș-Bolyai University in Cluj-Napoca, Romania.
 
-💻 Interested in Software Engineering, Backend Development and Mobile Applications.
+I'm particularly interested in software engineering, backend development and mobile applications. I enjoy working on projects that allow me to explore different technologies, understand how systems work and turn ideas into functional applications.
 
-🌱 Always looking to expand my technical knowledge through practical projects and new technologies.
+My GitHub brings together projects I've developed throughout university, covering everything from full-stack applications and mobile development to networking and embedded systems.
 
-🔗 [Connect with me on LinkedIn](https://www.linkedin.com/in/maria-cristina-airinei)
+[![LinkedIn](https://img.shields.io/badge/Let's_connect-LinkedIn-9CA9D9?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maria-cristina-airinei)
 
-## | Professional Experience
+## Industry Experience
 
-**Software Development Intern — Cloudflight, in partnership with Integra**  
-September 2026 – November 2026
+**Cloudflight, in partnership with Integra**  
+Software Development Intern · September – November 2026
 
-Worked on a full-stack vacation planning application using Java, Spring Boot, Angular and PostgreSQL, contributing to REST API development, frontend-backend integration and software testing.
+Contributed to a full-stack vacation planning application, working with Java, Spring Boot, Angular and PostgreSQL. My work involved REST API development, frontend-backend integration and software testing.
 
-**Software Development Intern — Life Is Hard**  
-February 2026 – April 2026
+**Life Is Hard**  
+Software Development Intern · February – April 2026
 
-Worked with PHP, Laravel and MySQL, focusing on backend development, external REST API integration and insurance-related workflows.
+Worked on backend development using PHP, Laravel and MySQL, with a focus on external API integrations and insurance-related workflows.
 
-## | Programming Languages
+## Technical Toolbox
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logo=dotnet&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+**Languages**
 
-## | Frameworks & Libraries
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-68217A?style=flat-square&logo=dotnet&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![SwiftUI](https://img.shields.io/badge/SwiftUI-147EFB?style=for-the-badge&logo=swift&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Avalonia](https://img.shields.io/badge/Avalonia-8B44AC?style=for-the-badge)
-![Qt](https://img.shields.io/badge/Qt-41CD52?style=for-the-badge&logo=qt&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
+**Frameworks & Libraries**
 
-## | Databases
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![SwiftUI](https://img.shields.io/badge/SwiftUI-147EFB?style=flat-square&logo=swift&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=flat-square&logo=vuedotjs&logoColor=4FC08D)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Avalonia](https://img.shields.io/badge/Avalonia-8B44AC?style=flat-square)
+![Qt](https://img.shields.io/badge/Qt-41CD52?style=flat-square&logo=qt&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge)
-![SwiftData](https://img.shields.io/badge/SwiftData-F05138?style=for-the-badge&logo=swift&logoColor=white)
+**Databases & Persistence**
 
-## | Software & Tools
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square)
+![SwiftData](https://img.shields.io/badge/SwiftData-F05138?style=flat-square&logo=swift&logoColor=white)
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
-![Cisco](https://img.shields.io/badge/Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
-![STM32](https://img.shields.io/badge/STM32CubeIDE-03234B?style=for-the-badge)
-![UiPath](https://img.shields.io/badge/UiPath-FA4616?style=for-the-badge&logo=uipath&logoColor=white)
+**Development Tools**
 
-## | Featured Projects
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=flat-square&logo=xcode&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white)
+![Cisco](https://img.shields.io/badge/Packet_Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
+![STM32](https://img.shields.io/badge/STM32CubeIDE-03234B?style=flat-square)
+![UiPath](https://img.shields.io/badge/UiPath-FA4616?style=flat-square&logo=uipath&logoColor=white)
 
-### [ParkSpot – Smart Parking Assistant](https://github.com/cristinaairinei/parkspot)
-iOS application for managing parking sessions, featuring GPS location, interactive maps, local persistence and client-server synchronization.
+## Things I've built
 
-**Technologies:** Swift, SwiftUI, SwiftData, MapKit, REST API, WebSocket.
+### Mobile & Software Development
 
-### [Toy Language Interpreter](https://github.com/cristinaairinei/toy-language-interpreter)
-Interpreter for a custom programming language, featuring multithreaded execution, garbage collection, static type checking and memory management.
+| Project | Description |
+|---|---|
+| [**ParkSpot**](https://github.com/cristinaairinei/parkspot) | Native iOS parking assistant with GPS tracking, interactive maps, offline persistence and server synchronization. |
+| [**Travel Booking System**](https://github.com/cristinaairinei/travel-booking-system) | Distributed flight reservation system combining a Java backend, C# desktop client and Vue.js web interface. |
+| [**Toy Language Interpreter**](https://github.com/cristinaairinei/toy-language-interpreter) | Custom programming language interpreter exploring concurrent execution, garbage collection, type checking and memory management. |
+| [**Fitness Tracker**](https://github.com/cristinaairinei/fitness-tracker-cpp) | C++ desktop application implementing layered architecture, persistent storage and software design patterns. |
 
-**Technologies:** Java, JavaFX, OOP, Multithreading, MVC.
+### Networking & Embedded Systems
 
-### [Fitness Tracker](https://github.com/cristinaairinei/fitness-tracker-cpp)
-Desktop application for managing fitness activities, featuring layered architecture, undo/redo functionality, filtering and persistent storage.
+| Project | Description |
+|---|---|
+| [**Network Programming Projects**](https://github.com/cristinaairinei/network-programming-projects) | TCP chat and UDP word-guessing applications exploring socket programming and cross-language communication. |
+| [**Cisco Network Topology**](https://github.com/cristinaairinei/cisco-network-topology) | Multi-router network infrastructure with IPv4 subnetting, routing, switching, DNS, HTTP and wireless connectivity. |
+| [**Arduino Climate Monitor**](https://github.com/cristinaairinei/arduino-climate-monitor) | Embedded system for real-time temperature and humidity monitoring using sensors and an LCD display. |
 
-**Technologies:** C++, Qt, CSV, JSON, Command and Strategy design patterns.
+### Algorithms & Data
 
-### [Arduino Climate Monitor](https://github.com/cristinaairinei/arduino-climate-monitor)
-Embedded system for real-time temperature and humidity monitoring using a DHT11 sensor, LCD display and shift register.
+| Project | Description |
+|---|---|
+| [**Caesar Cipher Analysis**](https://github.com/cristinaairinei/caesar-cipher-analysis) | Statistical cryptanalysis using frequency analysis, Chi-squared distance and Cosine similarity. |
+| [**Travel Booking Database**](https://github.com/cristinaairinei/travelbookings-SQL) | Relational database design and implementation using SQL Server and T-SQL. |
+| [**Data Structures**](https://github.com/cristinaairinei/data-structures-cpp) | C++ implementations of fundamental data structures and algorithms. |
 
-**Technologies:** Arduino, C++, Tinkercad, Embedded Systems.
+## Beyond these projects
 
-### [Caesar Cipher Frequency Analysis](https://github.com/cristinaairinei/caesar-cipher-analysis)
-Cryptanalysis project using statistical frequency analysis, Chi-squared distance and Cosine similarity to identify Caesar cipher encryption shifts.
-
-**Technologies:** C, Cryptography, Statistical Algorithms.
-
-### [Travel Booking Database](https://github.com/cristinaairinei/travelbookings-SQL)
-Relational database project for a travel booking system.
-
-**Technologies:** SQL Server, T-SQL, Relational Databases.
-
-## | Additional Academic Projects
-
-- **Travel Booking Client–Server Application** — Java, C#, Avalonia, SQLite, Socket Programming, Multithreading.
-- **Rock Paper Scissors Web Application** — Java, Spring Boot, MySQL, REST API, Authentication.
-- **UDP Guess the Word** — Python server and Java client communicating through UDP sockets.
-- **TCP Mini Chat** — Client-server communication using TCP and Spring Boot.
-- **Computer Network Infrastructure** — Cisco Packet Tracer, Subnetting, Routing, DNS and HTTP.
-- **Microcontroller Programming** — STM32, GPIO, Registers and Interrupts.
-- **Business Process Automation** — UiPath, Workflow Design and RPA.
-- **Logic and Functional Programming** — Prolog and Common Lisp.
-- **Data Structures and Algorithms** — C++, Algorithm Design and Problem Solving.
+I've also explored microcontroller programming with STM32, business process automation with UiPath, logic programming with Prolog and functional programming with Common Lisp.
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:C9A7EB,100:9CA9D9&height=100&section=footer"/>
